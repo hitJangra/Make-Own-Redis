@@ -1,0 +1,9 @@
+# Compiled binaries & object files
+*.o
+*.out
+server
+client
+build/
+
+# VS Code workspace settings (Copilot disable wali settings)
+.vscode/
