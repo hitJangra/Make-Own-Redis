@@ -27,7 +27,7 @@ static int32_t read_full(int fd, char *buf, size_t n){
         if(rv <= 0){
             return -1;
         }
-        assert((size_t)rv >= n);
+        assert((size_t)rv <= n);
         n -= (size_t)rv;
         buf += rv;
     }
@@ -100,7 +100,7 @@ int main(){
 
     rv = listen(fd, SOMAXCONN);
     if(rv){
-        die("isten()");
+        die("listen()");
     }
 
     while(true){
